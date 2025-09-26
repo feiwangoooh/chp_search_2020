@@ -1,0 +1,37 @@
+identity:
+  name: chp_search_tool
+  author: feiwangoooh
+  label:
+    en_US: chp_search
+    zh_Hans: 药典检索
+description:
+  human:
+    en_US: Chinese Pharmacopoeia(2020) Search Tool
+    zh_Hans: 中国药典检索工具
+  llm: Chinese Pharmacopoeia Search Tool, covers traditional chinese medicine, chemical drugs, biological products and general technologies, reflecting the development level of China's medical science and technology, and is authoritative and instructive.
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: query string
+      zh_Hans: 查询语句
+    human_description:
+      en_US: Search keywords or questions
+      zh_Hans: 搜索的关键词或问题
+    llm_description: Search keywords or questions entered by the user
+    form: llm
+  - name: limit
+    type: number
+    required: true
+    label:
+      en_US: items to return
+      zh_Hans: 返回对象数
+    human_description:
+      en_US: The maximum number of items returned after searching the pharmacopoeia(Default:1)
+      zh_Hans: 检索后返回的最大对象数量（默认：1）
+    llm_description: The number of contents to be returned after searching the pharmacopoeia. If this parameter is not input, the default setting value is 1.
+    form: llm
+extra:
+  python:
+    source: tools/chp_search.py

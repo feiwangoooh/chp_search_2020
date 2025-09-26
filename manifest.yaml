@@ -1,0 +1,48 @@
+version: 0.0.1
+type: plugin
+author: feiwangoooh
+name: chp_search_2020
+label:
+  en_US: Chinese Pharmacopoeia(V2020)
+  zh_Hans: 中国药典（2020版）
+description:
+  en_US: Chinese Pharmacopoeia(V2020)
+  zh_Hans: 中国药典（2020版），涵盖了中药、化学药品、生物制品和通用技术等方面。
+icon: yaodian_logo.png
+icon_dark: yaodian_logo_dark.png
+resource:
+  memory: 268435456
+  permission:
+    tool:
+      enabled: true
+    model:
+      enabled: true
+      llm: true
+      text_embedding: true
+      rerank: true
+      tts: true
+      speech2text: true
+      moderation: true
+    endpoint:
+      enabled: true
+    app:
+      enabled: true
+    storage:
+      enabled: true
+      size: 1048576
+plugins:
+  tools:
+    - provider/chinese_pharmacopoeia.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: null
+created_at: 2025-09-05T17:01:56.799945967+08:00
+privacy: PRIVACY.md
+verified: false

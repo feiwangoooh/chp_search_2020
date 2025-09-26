@@ -1,0 +1,29 @@
+identity:
+  author: feiwangoooh
+  name: chp_search_2020
+  label:
+    en_US: Chinese Pharmacopoeia(V2020)
+    zh_Hans: 中国药典（2020版）
+  description:
+    en_US: Chinese Pharmacopoeia(V2020)
+    zh_Hans:  中国药典（2020版）
+  icon: yaodian_logo.png
+credentials_for_provider:
+  dashscope_api_key:
+    help:
+      en_US: Get your DASHSCOPE API key from Aliyun Bailian Platform
+      zh_Hans: 从阿里云百炼平台获取 DASHSCOPE API key
+    label:
+      en_US: DASHSCOPE API key
+      zh_Hans: DASHSCOPE API key
+    placeholder:
+      en_US: Please input your DASHSCOPE API key
+      zh_Hans: 请输入你的 DASHSCOPE API key
+    required: true
+    type: secret-input
+    url: https://bailian.console.aliyun.com/?tab=model#/api-key
+tools:
+  - tools/chp_search.yaml
+extra:
+  python:
+    source: provider/chinese_pharmacopoeia.py
